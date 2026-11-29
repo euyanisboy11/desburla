@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A tua conta do banco está à venda? | Desburla</title><meta name="description" content="A automação do Claude Code que vê se as tuas passwords apareceram em fugas, sem as enviar.">
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"></head>
+<body><header class="topo"><a class="marca" href="index.html"><img src="logo.png" alt=""> Desburla</a>
+<nav><a href="index.html#burlas">Burlas</a><a href="vpn.html">VPN</a><a href="kit.html">Kit grátis</a><a href="ferramentas.html">Ferramentas</a><a href="sobre.html">Sobre</a></nav></header>
+<main><p class="etq">Guia grátis · Comentaste BANCO</p>
+<h1>A tua password do banco está à venda? Vê em 1 minuto</h1>
+<p><b>O que se passa:</b> segundo a Kaspersky (relatório de 8 de abril de 2026), em 2025 mais de um milhão de contas de banca online foram apanhadas por "infostealers", programas escondidos que copiam as passwords guardadas no browser. Depois são partilhadas na dark web, e quem as tem entra no teu banco como se fosses tu.</p>
+
+<div class="caixa"><h2>1. A automação do Claude Code (computador)</h2>
+<p>Pedi isto ao Claude Code:</p>
+<p class="nao"><i>"Cria um script PowerShell que vê se uma password já apareceu em fugas de dados, usando a API grátis Pwned Passwords do Have I Been Pwned com k-anonimato: calcula o SHA-1 no meu computador e só envia os 5 primeiros caracteres. A password nunca sai do PC nem fica guardada."</i></p>
+<ul class="fazer">
+<li><a href="verificar-password.ps1" download>Descarrega o script que saiu</a> (é texto: abre-o e lê-o antes de usar).</li>
+<li>Corre: <code>powershell -ExecutionPolicy Bypass -File verificar-password.ps1</code> e escreve a password (não aparece no ecrã).</li>
+<li>No nosso teste, "password123" apareceu <b>2 266 677 vezes</b> em fugas. Se a tua aparecer, muda-a já, em todos os sites onde a usas.</li>
+<li>Exportaste as passwords do gestor para CSV? <code>-Ficheiro exportacao.csv</code> verifica todas e mostra só o nome do site. <b>Apaga o ficheiro logo a seguir.</b></li></ul>
+<p class="nao">Sem computador: o Gestor de Passwords da Google ("Verificação de passwords") e o iPhone (Definições → Passwords → Recomendações de segurança) fazem uma verificação parecida, grátis.</p></div>
+
+<div class="caixa"><h2>2. Protege a conta (3 passos)</h2>
+<ul class="sinais">
+<li><b>Muda as passwords que apareceram</b>, e usa uma diferente em cada site.</li>
+<li><b>Liga a confirmação em 2 passos</b> no banco e no e-mail.</li>
+<li><b>Não guardes a password do banco no browser.</b> É o que estes programas copiam.</li></ul></div>
+
+<div class="caixa"><h2>3. Trava o programa antes de ele roubar</h2>
+<p>Os infostealers entram por ficheiros e programas "grátis" descarregados de sítios duvidosos. Um antivírus de confiança apanha-os antes de copiarem as passwords, e um alerta de fugas avisa-te quando o teu e-mail aparece numa.</p>
+<div class="caixa" style="border:3px solid #e11d2a"><b>Black Friday Surfshark: até segunda, 30 nov</b><p>A partir de 1,99 €/mês, com 3 meses extra. Preço visto no site da Surfshark a 29 nov 2026; confirma sempre o preço final antes de pagar.</p><p><a href="https://get.surfshark.net/aff_c?offer_id=2065&amp;aff_id=51424" rel="sponsored noopener" target="_blank">Ver a oferta (link de afiliado) →</a></p></div>
+<p>O que recomendamos: <a href="https://get.surfshark.net/aff_c?offer_id=2071&amp;aff_id=51424" rel="sponsored noopener" target="_blank">Surfshark (antivírus e alerta de fugas, link de afiliado) →</a></p>
+<p class="nao">Se comprares por este link, recebemos uma comissão sem custo extra para ti. Nenhum programa protege a 100%: os 3 passos acima continuam a ser o mais importante.</p></div>
+
+<div class="caixa"><h2>Regras de ouro</h2>
+<ul class="sinais">
+<li>O banco nunca te pede a password por SMS, e-mail ou chamada.</li>
+<li>Recebeste um código que não pediste? Alguém está a tentar entrar: muda a password.</li>
+<li>Instala apps só das lojas oficiais.</li></ul></div>
+</main>
+<footer><p><a href="https://www.instagram.com/desburla">Instagram</a> · <a href="https://www.tiktok.com/@viperhack.pt">TikTok</a> · <a href="https://www.youtube.com/@desburla">YouTube</a> · <a href="privacidade.html">Privacidade e afiliados</a></p>
+<p class="peq">Informação para te protegeres, não é aconselhamento jurídico nem financeiro. Em caso de burla: contacta logo o teu banco e apresenta queixa na PSP, GNR ou PJ.</p></footer>
+</body></html>
