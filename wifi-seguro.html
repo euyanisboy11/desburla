@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wi-Fi falso no café: a automação que te protege | Desburla</title><meta name="description" content="A automação do Claude Code, a skill e os atalhos que te protegem do Wi-Fi gémeo no café.">
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"></head>
+<body><header class="topo"><a class="marca" href="index.html"><img src="logo.png" alt=""> Desburla</a>
+<nav><a href="index.html#burlas">Burlas</a><a href="vpn.html">VPN</a><a href="kit.html">Kit grátis</a><a href="ferramentas.html">Ferramentas</a><a href="sobre.html">Sobre</a></nav></header>
+<main><p class="etq">Guia grátis · Comentaste WIFI</p>
+<h1>Wi-Fi falso no café: a automação que te protege sozinha</h1>
+<p><b>O truque:</b> alguém num café cria uma rede com o mesmo nome da do sítio (um "Wi-Fi gémeo"). O teu telemóvel liga-se sozinho e tudo o que envias passa primeiro pelo portátil dele: pode mostrar-te páginas falsas e ver o que mandas em sites sem cadeado.</p>
+<p>Aqui está o que eu pedi ao Claude Code e como pões o mesmo a funcionar no telemóvel e no computador. Leva 5 minutos.</p>
+
+<div class="caixa"><h2>1. No telemóvel (sem programar nada)</h2>
+<h3>iPhone: um atalho que liga a proteção sozinho</h3>
+<ul class="fazer">
+<li>Abre a app <b>Atalhos</b> → separador <b>Automatização</b> → <b>+</b>.</li>
+<li>Escolhe <b>Wi-Fi</b> → em rede, escolhe <b>qualquer rede</b> (se a tua versão não tiver essa opção, marca as redes públicas onde costumas ir) → <b>Executar imediatamente</b>.</li>
+<li>Adiciona a ação <b>Definir VPN</b> → <b>Ligar</b> → escolhe a tua VPN. Pronto: sempre que entras num Wi-Fi, a proteção liga-se sem perguntar.</li></ul>
+<h3>Android: proteção sempre ligada</h3>
+<ul class="fazer">
+<li><b>Definições → Rede e Internet → VPN</b> → toca na engrenagem ao lado da tua VPN → liga <b>VPN sempre ativa</b>. O caminho muda um pouco de marca para marca.</li>
+<li>Na app da tua VPN, procura também a opção de <b>ligação automática</b> em redes Wi-Fi.</li></ul>
+<h3>A skill do Claude: "esta rede é falsa?"</h3>
+<p>Antes de te ligares, tira um print da lista de redes e manda-o ao Claude com a skill <b>Wi-Fi seguro</b> instalada (<a href="wifi-seguro-skill.zip">descarregar a skill</a>; no Claude: Definições → Capacidades → Skills → carregar o ficheiro). Ele diz-te qual é a rede gémea e qual usar.</p>
+<p class="nao">Não tens skills no teu plano? Cola isto em qualquer IA (Claude, ChatGPT…) com o print: <i>"Vou mandar-te um print da lista de redes Wi-Fi do meu telemóvel. Diz-me se há redes com o mesmo nome (uma aberta e outra protegida), qual parece a verdadeira, qual devo evitar e o que fazer. Responde em 3 linhas."</i></p></div>
+
+<div class="caixa"><h2>2. No computador: a automação do Claude Code</h2>
+<p>Pedi isto ao Claude Code:</p>
+<p class="nao"><i>"Cria um script PowerShell para o Windows que, sempre que eu me ligar a uma rede Wi-Fi: (1) vê se a rede é aberta ou se há por perto outra rede com o mesmo nome mas outra segurança; (2) se for o caso, liga a minha VPN e mostra um aviso; (3) ignora as minhas redes de confiança. Explica-me como o pôr a correr sozinho no Agendador de Tarefas."</i></p>
+<ul class="fazer">
+<li><a href="wifi-seguro.ps1" download>Descarrega o script que saiu</a> (é texto: abre-o e lê-o antes de usar). Corre só no teu computador e não envia nada para lado nenhum.</li>
+<li>Muda 2 linhas no início: os nomes das tuas redes de confiança (casa, trabalho) e o nome da tua ligação VPN do Windows (ou o caminho da app da VPN).</li>
+<li>Testa sem mudar nada: <code>powershell -ExecutionPolicy Bypass -File wifi-seguro.ps1 -Teste -SimularGemeo</code></li>
+<li>Para correr sozinho sempre que te ligas a uma rede, cola no Prompt de Comandos (muda o caminho):<br>
+<code>schtasks /create /tn "Wi-Fi seguro" /tr "powershell -WindowStyle Hidden -ExecutionPolicy Bypass -File C:\caminho\wifi-seguro.ps1" /sc onevent /ec Microsoft-Windows-NetworkProfile/Operational /mo "*[System[(EventID=10000)]]"</code></li></ul></div>
+
+<div class="caixa"><h2>3. A proteção que a automação liga</h2>
+<p>A automação só avisa e liga a proteção: quem encripta o que envias é uma <b>VPN</b>. Usa uma de confiança, nunca uma VPN grátis desconhecida (<a href="vpn.html">porquê</a>).</p>
+<div class="caixa" style="border:3px solid #e11d2a"><b>Black Friday Surfshark: até segunda, 30 nov</b><p>A partir de 1,99 €/mês, com 3 meses extra. Preço visto no site da Surfshark a 29 nov 2026; confirma sempre o preço final antes de pagar.</p><p><a href="https://get.surfshark.net/aff_c?offer_id=2065&amp;aff_id=51424" rel="sponsored noopener" target="_blank">Ver a oferta (link de afiliado) →</a></p></div>
+<p>A que recomendamos: <a href="https://get.surfshark.net/aff_c?offer_id=2065&amp;aff_id=51424" rel="sponsored noopener" target="_blank">Surfshark (link de afiliado) →</a></p>
+<p class="nao">Se comprares por este link, recebemos uma comissão sem custo extra para ti. Uma VPN protege o caminho até ao servidor dela: não te torna anónimo e não te protege de SMS, chamadas ou sites falsos onde tu próprio metes os dados.</p></div>
+
+<div class="caixa"><h2>Regras de ouro no Wi-Fi público</h2>
+<ul class="sinais">
+<li>Duas redes com o mesmo nome? Pergunta ao funcionário qual é a verdadeira.</li>
+<li>Rede aberta: nada de banco, pagamentos ou logins importantes sem proteção.</li>
+<li>Desliga a ligação automática a redes abertas e esquece as que já não usas.</li>
+<li>Na dúvida, usa os dados móveis.</li></ul></div>
+</main>
+<footer><p><a href="https://www.instagram.com/desburla">Instagram</a> · <a href="https://www.tiktok.com/@viperhack.pt">TikTok</a> · <a href="https://www.youtube.com/@desburla">YouTube</a> · <a href="privacidade.html">Privacidade e afiliados</a></p>
+<p class="peq">Informação para te protegeres, não é aconselhamento jurídico nem financeiro. Em caso de burla: contacta logo o teu banco e apresenta queixa na PSP, GNR ou PJ.</p></footer>
+</body></html>
