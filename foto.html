@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Esta foto diz onde moras | Desburla</title><meta name="description" content="Como ver e apagar os dados escondidos (GPS) das tuas fotos, no telemóvel e no computador.">
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"></head>
+<body><header class="topo"><a class="marca" href="index.html"><img src="logo.png" alt=""> Desburla</a>
+<nav><a href="index.html#burlas">Burlas</a><a href="vpn.html">VPN</a><a href="kit.html">Kit grátis</a><a href="ferramentas.html">Ferramentas</a><a href="sobre.html">Sobre</a></nav></header>
+<main><p class="etq">Guia grátis · Comentaste FOTO</p>
+<h1>Esta foto diz onde moras: como limpar os dados escondidos</h1>
+<p><b>O que se passa:</b> cada foto do telemóvel guarda dados escondidos (EXIF): o modelo do telemóvel, a data e a hora e, se a localização da câmara estiver ligada, as coordenadas exatas. Instagram, Facebook e WhatsApp (como foto normal) apagam a maior parte disto ao publicar. Mas se a enviares <b>como ficheiro/documento</b>, por <b>e-mail</b>, por link da nuvem ou num anúncio de venda, quem a recebe pode ver o ponto no mapa.</p>
+
+<div class="caixa"><h2>1. No telemóvel (2 minutos)</h2>
+<ul class="fazer">
+<li><b>iPhone:</b> Definições → Privacidade → Serviços de localização → Câmara → <b>Nunca</b>. Para uma foto já tirada: ao partilhar, toca em <b>Opções</b> e desliga <b>Localização</b>.</li>
+<li><b>Android:</b> na app Câmara → Definições → desliga <b>Etiquetas de localização</b> (o nome muda de marca para marca). No Google Fotos: Definições → Partilha → <b>Remover a localização geográfica</b>.</li>
+<li>No WhatsApp, envia como <b>foto</b> e não como <b>documento</b>.</li></ul></div>
+
+<div class="caixa"><h2>2. No computador: a automação do Claude Code</h2>
+<p>Pedi isto ao Claude Code:</p>
+<p class="nao"><i>"Cria um script PowerShell para o Windows que pega em todas as fotos de uma pasta, avisa quais têm localização GPS e guarda cópias sem nenhum metadado numa pasta 'limpas', sem mexer nos originais e sem enviar nada para a internet."</i></p>
+<ul class="fazer">
+<li><a href="limpar-fotos.ps1" download>Descarrega o script que saiu</a> (é texto: abre-o e lê-o antes de usar).</li>
+<li>Corre: <code>powershell -ExecutionPolicy Bypass -File limpar-fotos.ps1 -Pasta "C:\caminho\das\fotos"</code></li>
+<li>Testámos com uma foto com coordenadas: o script avisou "tinha a localização" e a cópia limpa ficou sem GPS e sem o modelo do telemóvel.</li></ul>
+<p class="nao">Queres ver o que uma foto tem antes? No Windows: botão direito → Propriedades → Detalhes. No iPhone: abre a foto e desliza para cima.</p></div>
+
+<div class="caixa"><h2>Regras de ouro</h2>
+<ul class="sinais">
+<li>Anúncios de venda (casa, carro, bicicleta): limpa sempre as fotos antes.</li>
+<li>Mesmo sem GPS, o fundo da foto (placas, número da porta, vista da janela) também diz onde estás.</li>
+<li>Fotos das crianças: nunca com localização.</li></ul></div>
+</main>
+<footer><p><a href="https://www.instagram.com/desburla">Instagram</a> · <a href="https://www.tiktok.com/@viperhack.pt">TikTok</a> · <a href="https://www.youtube.com/@desburla">YouTube</a> · <a href="privacidade.html">Privacidade e afiliados</a></p>
+<p class="peq">Informação para te protegeres, não é aconselhamento jurídico nem financeiro. Em caso de burla: contacta logo o teu banco e apresenta queixa na PSP, GNR ou PJ.</p></footer>
+</body></html>
