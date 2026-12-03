@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Este link vai para onde? | Desburla</title><meta name="description" content="Como ver para onde vai um link de SMS ou de um QR, sem o abrir.">
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"></head>
+<body><header class="topo"><a class="marca" href="index.html"><img src="logo.png" alt=""> Desburla</a>
+<nav><a href="index.html#burlas">Burlas</a><a href="vpn.html">VPN</a><a href="kit.html">Kit grátis</a><a href="ferramentas.html">Ferramentas</a><a href="sobre.html">Sobre</a></nav></header>
+<main><p class="etq">Guia grátis · Comentaste QR ou LINK</p>
+<h1>Este link vai para onde? Vê o destino sem o abrir</h1>
+<p><b>O que se passa:</b> os links curtos (de SMS, e-mails e códigos QR) escondem o destino. Um link pode saltar por vários endereços até chegar a uma página falsa de pagamento, igual à verdadeira. Nos QR há quem cole um autocolante por cima do código verdadeiro (já aconteceu em parquímetros, segundo avisos da FTC norte-americana).</p>
+
+<div class="caixa"><h2>1. No telemóvel (sem instalar nada)</h2>
+<ul class="fazer">
+<li><b>QR:</b> quando a câmara lê o código, aparece o endereço. Lê-o antes de tocar. Se não for o site oficial (ex.: o da câmara municipal ou o da empresa), não abras.</li>
+<li><b>SMS:</b> carrega <b>sem largar</b> em cima do link: o telemóvel mostra o endereço e, às vezes, uma pré-visualização. Não toques.</li>
+<li>Para pagar estacionamento, encomendas ou taxas: abre tu a <b>app oficial</b> ou escreve o endereço oficial.</li></ul></div>
+
+<div class="caixa"><h2>2. No computador: a automação do Claude Code</h2>
+<p>Pedi isto ao Claude Code:</p>
+<p class="nao"><i>"Cria uma automação que segue um link passo a passo, sem abrir a página, e diz o destino final e os sinais de alerta."</i></p>
+<ul class="fazer">
+<li><a href="ver-link.ps1" download>Descarrega o script que saiu</a> (é texto: abre-o e lê-o antes de usar).</li>
+<li>Corre: <code>powershell -ExecutionPolicy Bypass -File ver-link.ps1 -Link "https://link-que-recebeste"</code></li>
+<li>Ele só pede o cabeçalho de cada endereço (não descarrega a página nem corre nada dela) e mostra cada salto, o destino final e avisos: sem https, letras disfarçadas, endereço IP, muitos saltos, nome de banco ou dos correios num domínio que não é o oficial.</li>
+<li>Testámos com um encurtador real (mostrou o destino) e com um endereço falso de banco (avisou que não era o oficial).</li></ul>
+<p class="nao">Alternativas grátis no browser: urlscan.io e VirusTotal (colas o link e eles abrem-no por ti, longe do teu telemóvel).</p></div>
+
+<div class="caixa"><h2>Regras de ouro</h2>
+<ul class="sinais">
+<li>Nenhum banco, nem os correios, nem as Finanças te pedem o cartão por um link de SMS.</li>
+<li>Um "sem sinais" no script não garante que o site é seguro: nunca metas dados do cartão a partir de um link.</li>
+<li>Já meteste os dados? Liga já ao teu banco para bloquear o cartão.</li></ul></div>
+</main>
+<footer><p><a href="https://www.instagram.com/desburla">Instagram</a> · <a href="https://www.tiktok.com/@viperhack.pt">TikTok</a> · <a href="https://www.youtube.com/@desburla">YouTube</a> · <a href="privacidade.html">Privacidade e afiliados</a></p>
+<p class="peq">Informação para te protegeres, não é aconselhamento jurídico nem financeiro. Em caso de burla: contacta logo o teu banco e apresenta queixa na PSP, GNR ou PJ.</p></footer>
+</body></html>
