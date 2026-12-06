@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subscrições esquecidas | Desburla</title><meta name="description" content="Descobre as subscrições que pagas sem saber, com uma automação do Claude Code.">
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"></head>
+<body><header class="topo"><a class="marca" href="index.html"><img src="logo.png" alt=""> Desburla</a>
+<nav><a href="index.html#burlas">Burlas</a><a href="vpn.html">VPN</a><a href="kit.html">Kit grátis</a><a href="ferramentas.html">Ferramentas</a><a href="sobre.html">Sobre</a></nav></header>
+<main><p class="etq">Guia grátis · Comentaste SUBS</p>
+<h1>Estás a pagar subscrições que já esqueceste? Descobre em 1 minuto</h1>
+<p><b>O que se passa:</b> apps, streaming, ginásio, "testes grátis" que passaram a pagos… São poucos euros por mês e por isso ninguém repara. Somados, chegam facilmente a centenas de euros por ano.</p>
+
+<div class="caixa"><h2>1. A automação do Claude Code</h2>
+<p>Pedi isto ao Claude Code:</p>
+<p class="nao"><i>"Cria uma automação que lê o extrato do meu banco e me mostra as cobranças que se repetem todos os meses, com o total por ano."</i></p>
+<ul class="fazer">
+<li>No homebanking, exporta os movimentos dos últimos 3 meses em <b>CSV</b> (ou Excel guardado como CSV).</li>
+<li><a href="ver-subscricoes.ps1" download>Descarrega o script</a> (é texto: abre-o e lê-o antes de usar).</li>
+<li>Corre: <code>powershell -ExecutionPolicy Bypass -File ver-subscricoes.ps1 -Extrato "extrato.csv"</code></li>
+<li>Recebes a lista: o serviço, quanto pagas por mês e <b>quanto pagas por ano</b>.</li>
+<li><b>Tudo corre no teu computador:</b> o extrato não é enviado para lado nenhum. Testei com um extrato de exemplo: 5 subscrições, 850 € por ano.</li></ul></div>
+
+<div class="caixa"><h2>2. Sem computador (no telemóvel)</h2>
+<ul class="fazer">
+<li><b>iPhone:</b> Definições → o teu nome → Subscrições.</li>
+<li><b>Android:</b> Play Store → foto de perfil → Pagamentos e subscrições → Subscrições.</li>
+<li>Na app do banco, procura no extrato o mesmo valor repetido em meses seguidos.</li></ul></div>
+
+<div class="caixa"><h2>3. Depois de encontrares</h2>
+<ul class="fazer">
+<li>Cancela as que já não usas, <b>no próprio serviço</b> (ou na loja de apps), antes da próxima renovação.</li>
+<li>Uma cobrança que não reconheces? Liga para o número que está no verso do cartão: pode ser fraude.</li>
+<li>Nos "testes grátis", põe um lembrete 2 dias antes do fim.</li></ul></div>
+</main>
+<footer><p><a href="https://www.instagram.com/desburla">Instagram</a> · <a href="https://www.tiktok.com/@viperhack.pt">TikTok</a> · <a href="https://www.youtube.com/@desburla">YouTube</a> · <a href="privacidade.html">Privacidade e afiliados</a></p>
+<p class="peq">Informação para te protegeres, não é aconselhamento jurídico nem financeiro. Em caso de burla: contacta logo o teu banco e apresenta queixa na PSP, GNR ou PJ.</p></footer>
+</body></html>
